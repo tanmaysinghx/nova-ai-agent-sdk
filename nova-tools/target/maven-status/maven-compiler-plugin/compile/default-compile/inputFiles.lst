@@ -1,0 +1,5 @@
+/home/tanmaysinghx/Developer/SDKs/nova-ai-agent-sdk/nova-tools/src/main/java/io/nova/tools/ToolRegistry.java
+/home/tanmaysinghx/Developer/SDKs/nova-ai-agent-sdk/nova-tools/src/main/java/io/nova/tools/builtin/CalculatorTool.java
+/home/tanmaysinghx/Developer/SDKs/nova-ai-agent-sdk/nova-tools/src/main/java/io/nova/tools/builtin/RandomNumberTool.java
+/home/tanmaysinghx/Developer/SDKs/nova-ai-agent-sdk/nova-tools/src/main/java/io/nova/tools/builtin/TimeTool.java
+/home/tanmaysinghx/Developer/SDKs/nova-ai-agent-sdk/nova-tools/src/main/java/io/nova/tools/builtin/WeatherTool.java
