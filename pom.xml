@@ -47,7 +47,7 @@
         <logback.version>1.5.16</logback.version>
         <junit.version>5.11.4</junit.version>
         <mockito.version>5.15.2</mockito.version>
-        <spring-boot.version>3.4.1</spring-boot.version>
+        <spring-boot.version>4.1.0</spring-boot.version>
 
         <!-- Plugin Versions -->
         <maven-compiler-plugin.version>3.13.0</maven-compiler-plugin.version>
