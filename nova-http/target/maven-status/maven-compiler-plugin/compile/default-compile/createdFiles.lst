@@ -1,5 +1,0 @@
-io/nova/http/HttpResponseException.class
-io/nova/http/NovaHttpClient.class
-io/nova/http/SseParser.class
-io/nova/http/SseParser$1.class
-io/nova/http/SseEvent.class

@@ -1,3 +1,0 @@
-io/nova/memory/InMemoryMemory.class
-io/nova/memory/SlidingWindowMemory.class
-io/nova/memory/TokenLimitedMemory.class

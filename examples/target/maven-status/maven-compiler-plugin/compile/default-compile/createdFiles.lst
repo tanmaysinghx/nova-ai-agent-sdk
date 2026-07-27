@@ -1,6 +1,0 @@
-io/nova/examples/StreamingChatExample$MockStreamingProvider.class
-io/nova/examples/ToolCallingAgentExample$MockToolCallingProvider.class
-io/nova/examples/ToolCallingAgentExample.class
-io/nova/examples/BasicChatExample.class
-io/nova/examples/StreamingChatExample.class
-io/nova/examples/BasicChatExample$MockLlmProvider.class
